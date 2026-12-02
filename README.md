@@ -47,19 +47,6 @@
   - Researching Continual Learning and Parameter-Efficient Fine-Tuning (PEFT)
   - Exploring LoRA-based adaptation and routing methods with Vision Transformers (ViT)
 
-## Selected Projects
-
-A selection of public repositories focused on **efficient AI**, **model adaptation**, and **practical experimentation**.
-
-| Project | Focus | What it demonstrates |
-| :--- | :--- | :--- |
-| **[LLM Inference Optimization](https://github.com/dongkyuhyeon/LLM-Inference-Optimization)** | LLM Systems · KV Cache | Experiments on context-length scaling, MLA weight absorption, and attention-sink retention. |
-| **[EXAONE 4.0 Quantization](https://github.com/dongkyuhyeon/Lg-aimers-8-exaone4-quantization-competition)** | Quantization · Model Efficiency | Competition experiments documenting quantization, lightweight inference, and unsuccessful as well as effective approaches. |
-| **[LoRA Semantic Oracle Experiment](https://github.com/dongkyuhyeon/LoRA-semantic-oracle-experiment)** | Continual Learning · PEFT | Controlled ImageNet-A experiments designed to test class-consistent expert routing against learned LoRA routing. |
-| **[FlyGCL](https://github.com/dongkyuhyeon/FlyGCL)** | General Continual Learning · ViT | Framework and baselines for evaluating pretrained-model continual learning under streaming settings. |
-| **[XLM-R Multilingual Transfer](https://github.com/dongkyuhyeon/Experimental-on-XLM-R-Multilingual-Transfer-Learning)** | NLP · Transfer Learning | Zero-shot, few-shot, and multilingual fine-tuning comparisons for named entity recognition. |
-| **[Autoresearch Study](https://github.com/dongkyuhyeon/autoresearch-study)** | AI-assisted Research · Domain Adaptation | Structural-stability prediction experiments with synthetic augmentation and training-stability analysis. |
-
 ## Tech Stack
 - Python
 - PyTorch
